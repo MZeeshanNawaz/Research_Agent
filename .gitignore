@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Database and exports
+research_agent.db
+documents.csv
+
+# OS/editor files
+.DS_Store
+.vscode/
